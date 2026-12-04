@@ -1,2 +1,16 @@
 # Laba9
 This is laborature work number 9
+![Картинка](Images/image1.png)
+![Картинка](Images/image2.png)
+![Картинка](Images/image3.png)
+![Картинка](Images/image4.png)
+![Картинка](Images/image5.png)
+![Картинка](Images/image6.png)
+![Картинка](Images/image7.png)
+![Картинка](Images/image8.png)
+![Картинка](Images/image9.png)
+![Картинка](Images/image10.png)
+![Картинка](Images/image11.png)
+![Картинка](Images/image12.png)
+![Картинка](Images/image13.png)
+![Картинка](Images/image14.png)
