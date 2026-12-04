@@ -1,2 +1,2 @@
-# Laba9
-This is laborature work number 9
+# Labs
+Все лабораторные работы лежат в programs, в том числе и девятая с её картинками в README
